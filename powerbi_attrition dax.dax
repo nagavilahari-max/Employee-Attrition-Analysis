@@ -1,0 +1,3 @@
+Total Headcount = COUNTROWS(employees)
+Employees Left = SUM(employees[attrition_flag])
+Attrition Rate % = DIVIDE([Employees Left], [Total Headcount], 0)
